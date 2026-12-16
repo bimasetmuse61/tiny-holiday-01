@@ -5,7 +5,7 @@ from pathlib import Path
 HOLIDAY_NAME = "Sock Amnesty Day"
 CELEBRATION = (
     "forgive one missing sock, wear its survivor proudly, "
-    "and thank the laundry for returning everyone else"
+    "and set one place at dinner for the escapee"
 )
 
 
